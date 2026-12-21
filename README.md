@@ -756,6 +756,7 @@ Each skill is documented in four sections — *What it is*, *When to use*, *Key 
 - **검증 라운드 / Rounds** — PROMPT-TEST-REPORT + V2·V3·V4·V5 총 5라운드 프롬프트 정밀 검증. / *5 verification rounds (PROMPT-TEST-REPORT + V2/V3/V4/V5).*
 - **참조 자료 / References** — references 3종 (`sentence-techniques.md`·`paragraph-techniques.md`·`whole-sermon-techniques.md`) — 문장·문단·전체 3계층 글쓰기 기술을 v1.1.0에서 보강. / *3 references covering sentence/paragraph/whole-sermon techniques — substantially expanded in v1.1.0.*
 - **할루시네이션 방지 / Anti-hallucination** — 글쓰기 자체 코칭이므로 신학·통계 인용을 직접 생성하지 않으며, 인용은 사용자 초안에 등장한 것만 다룸. / *Craft-only coaching — does not introduce theological or statistical claims; only handles citations already present in the user's draft.*
+- **[ReMynd](https://remyndai.com)** — Mac과 AI 에이전트에 로컬 포토그래픽 메모리를 제공하는 macOS 데스크톱 앱. 활성 창 캡처와 Mac 로컬 음성 전사를 지원하며 기본적으로 사용자 컴퓨터에 저장됩니다.
 
 ---
 
